@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ImgEnhance Browser Extension – AI Image Upscaler &amp; Local WebP Converter</title>
+    <meta
+      name="description"
+      content="Open-source Chrome, Edge, and Firefox extension for ImgEnhance. Right-click any web image to upscale to 4K, sharpen blurry text, restore old photos, or convert WebP to PNG/JPG locally."
+    />
+    <link rel="canonical" href="https://imgenhance.com/chrome-extension" />
+    <style>
+      :root {
+        --bg: #f8faf8;
+        --fg: #1d261f;
+        --muted: #556358;
+        --card: #ffffff;
+        --border: #dfe6e0;
+        --primary: #4f7a5a;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #141a15;
+          --fg: #f1f5f2;
+          --muted: #9eb0a2;
+          --card: #1c241e;
+          --border: #2c382f;
+          --primary: #79ad86;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--fg);
+        line-height: 1.6;
+      }
+      main {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 48px 20px 72px;
+      }
+      .badge {
+        display: inline-block;
+        padding: 4px 12px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        font-size: 12px;
+        color: var(--muted);
+      }
+      h1 { font-size: 2rem; line-height: 1.25; margin: 16px 0 12px; }
+      p.lead { color: var(--muted); font-size: 1.05rem; max-width: 640px; }
+      .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 36px; }
+      .btn {
+        display: inline-block;
+        padding: 10px 18px;
+        border-radius: 10px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .btn-primary { background: var(--primary); color: #ffffff; }
+      .btn-outline { border: 1px solid var(--border); color: var(--fg); background: var(--card); }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 18px;
+      }
+      .card h2 { font-size: 1rem; margin: 0 0 6px; }
+      .card p { font-size: 0.9rem; color: var(--muted); margin: 0; }
+      footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); }
+      footer a { color: var(--primary); text-decoration: none; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <span class="badge">Open Source · Manifest V3 · Chrome · Edge · Firefox</span>
+      <h1>ImgEnhance – AI Image Upscaler &amp; Local WebP Converter</h1>
+      <p class="lead">
+        Right-click any web image to upscale to 4K, sharpen blurry text, restore old photos,
+        remove glare or shadows, or save WebP images as PNG/JPG 100% locally in your browser.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://imgenhance.com/chrome-extension">Official Extension Page</a>
+        <a class="btn btn-outline" href="https://imgenhance.com">Open ImgEnhance Web Workbench</a>
+      </div>
+      <section class="grid">
+        <div class="card">
+          <h2>Right-Click AI Modes</h2>
+          <p>
+            Directly open images in
+            <a href="https://imgenhance.com/tool/enhance-text-in-image">Sharpen Blurry Text</a>,
+            <a href="https://imgenhance.com/tool/old-photo-restore">Old Photo Restore</a>,
+            <a href="https://imgenhance.com/tool/remove-glare">Remove Glare</a>, or
+            <a href="https://imgenhance.com/enhance/upscale">4K Upscale</a>.
+          </p>
+        </div>
+        <div class="card">
+          <h2>Side Panel Inspector</h2>
+          <p>
+            Scan visible images on the active tab, view real pixel dimensions, flag Low Res
+            (&lt; 800px) images, or paste screenshots directly.
+          </p>
+        </div>
+        <div class="card">
+          <h2>100% Local PNG &amp; JPG</h2>
+          <p>
+            Convert WebP to PNG or JPG on-device using OffscreenCanvas with zero uploads,
+            zero tracking, and no &lt;all_urls&gt; permission.
+          </p>
+        </div>
+      </section>
+      <footer>
+        Built by <a href="https://imgenhance.com">ImgEnhance</a> ·
+        <a href="https://imgenhance.com/privacy">Privacy Policy</a> ·
+        <a href="mailto:support@imgenhance.com">support@imgenhance.com</a>
+      </footer>
+    </main>
+  </body>
+</html>
