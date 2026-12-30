@@ -13,10 +13,10 @@ export const MIN_SCAN_DIMENSION_PX = 64;
 export function getStoreReviewUrl(): string {
   const target = env?.BROWSER;
   if (target === 'firefox') {
-    return 'https://addons.mozilla.org/';
+    return 'https://addons.mozilla.org/en-US/firefox/addon/imgenhance-ai-image-upscaler/reviews/';
   }
   if (target === 'edge') {
     return 'https://microsoftedge.microsoft.com/addons/';
   }
-  return 'https://chromewebstore.google.com/';
+  return 'https://chromewebstore.google.com/detail/flmeinacacbmlkmlbdfmfjlmfogjgdah/reviews';
 }

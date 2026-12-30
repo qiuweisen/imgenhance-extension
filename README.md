@@ -6,6 +6,9 @@
 
 Official open-source browser extension for **[ImgEnhance](https://imgenhance.com)** — built with WXT, React 19, and Tailwind CSS v4 for **Chrome**, **Microsoft Edge**, and **Firefox**.
 
+- **Install on Chrome**: [Chrome Web Store](https://chromewebstore.google.com/detail/imgenhance-%E2%80%93-ai-image-ups/flmeinacacbmlkmlbdfmfjlmfogjgdah)
+- **Install on Firefox**: [Firefox Add-ons (AMO)](https://addons.mozilla.org/en-US/firefox/addon/imgenhance-ai-image-upscaler/)
+
 Right-click any web image to upscale to 4K, sharpen blurry text, restore old photos, remove glare or shadows, or convert WebP images to PNG/JPG **100% locally in your browser**.
 
 ## Features
